@@ -1,15 +1,15 @@
-# Google DNS
+# Title: Pi-hole Zero-Trust Encrypted DNS (DoH/DoT/DoQ) Blocklist
+# Format: Domains only (compatible with Pi-hole v5 / v6 Gravity)
+# Updated: 2026-11-30
+# Note: IP addresses and URL paths are intentionally excluded (use router firewall for IPs).
+
+# --- Google DNS ---
 dns.google
 dns.google.com
+dns64.dns.google
 dns.googleapis.com
-dns.google/resolve
-dns.google/dns-query
-8.8.8.8
-8.8.4.4
-2001:4860:4860::8888
-2001:4860:4860::8844
 
-# Cloudflare DNS
+# --- Cloudflare DNS ---
 cloudflare-dns.com
 mozilla.cloudflare-dns.com
 security.cloudflare-dns.com
@@ -17,251 +17,121 @@ family.cloudflare-dns.com
 chrome.cloudflare-dns.com
 one.one.one.one
 1dot1dot1dot1.cloudflare-dns.com
-cloudflare-dns.com/dns-query
-dns.quic.cloudflare-dns.com
-h3.cloudflare-dns.com
-1.1.1.1
-1.0.0.1
-2606:4700:4700::1111
-2606:4700:4700::1001
+dns64.cloudflare-dns.com
+dns.cloudflare-gateway.com
 
-# Quad9
+# --- Quad9 ---
 dns.quad9.net
+dns9.quad9.net
 dns10.quad9.net
 dns11.quad9.net
-dns9.quad9.net
-9.9.9.9
-149.112.112.112
-2620:fe::fe
-2620:fe::9
+dns12.quad9.net
 
-# NextDNS
-dns.nextdns.io
-dns1.nextdns.io
-dns2.nextdns.io
-dns.nextdns.io/dns-query
-h3.dns.nextdns.io
-ws.dns.nextdns.io
-grpc.dns.nextdns.io
-dns.quic.nextdns.io
-76.76.2.0
-76.76.10.0
-2a07:a8c0::1
-2a07:a8c1::1
+# --- DNS4EU (European Public DNS) ---
+protective.joindns4.eu
+unfiltered.joindns4.eu
+child.joindns4.eu
+noads.joindns4.eu
+child-noads.joindns4.eu
 
-# OpenDNS / Cisco
-doh.opendns.com
-dns.opendns.com
-doh.opendns.com/dns-query
-208.67.222.222
-208.67.220.220
-2620:119:35::35
-2620:119:53::53
-
-# AdGuard
+# --- AdGuard DNS ---
+dns.adguard-dns.com
+family.adguard-dns.com
+unfiltered.adguard-dns.com
 dns.adguard.com
 dns-family.adguard.com
 dns-unfiltered.adguard.com
-dns.adguard.com/dns-query
-dns.quic.adguard.com
-h3.dns.adguard.com
-ws.dns.adguard.com
-94.140.14.14
-94.140.15.15
-2a10:50c0::ad1:ff
-2a10:50c0::ad2:ff
 
-# CleanBrowsing
+# --- NextDNS ---
+dns.nextdns.io
+dns1.nextdns.io
+dns2.nextdns.io
+doh.dns.nextdns.io
+steering.nextdns.io
+mozilla.nextdns.io
+
+# --- Control D ---
+freedns.controld.com
+dns.controld.com
+p0.freedns.controld.com
+p1.freedns.controld.com
+p2.freedns.controld.com
+p3.freedns.controld.com
+family.freedns.controld.com
+uncensored.freedns.controld.com
+
+# --- OpenDNS / Cisco Umbrella ---
+doh.opendns.com
+dns.opendns.com
+doh.familyshield.opendns.com
+doh.sandbox.opendns.com
+doh.umbrella.com
+dns.umbrella.com
+
+# --- CleanBrowsing ---
 doh.cleanbrowsing.org
 security-filter-dns.cleanbrowsing.org
 family-filter-dns.cleanbrowsing.org
 adult-filter-dns.cleanbrowsing.org
-185.228.168.9
-185.228.169.9
-2a0d:2a00:1::2
-2a0d:2a00:2::2
 
-# DNS.SB
+# --- DNS.SB ---
 doh.dns.sb
+dot.dns.sb
 dns.sb
-45.11.45.11
-185.222.222.222
 
-# Mullvad
-doh.mullvad.net
-dot.mullvad.net
-dns.quic.mullvad.net
-194.242.2.2
-2a07:e340::2
+# --- Wikimedia DNS ---
+wikimedia-dns.org
 
-# Tenta
-doh.tenta.io
+# --- RethinkDNS ---
+sky.rethinkdns.com
+max.rethinkdns.com
+basic.rethinkdns.com
 
-# Yandex
-dns.yandex.net
-dns.yandex.com
-77.88.8.8
-77.88.8.1
-2a02:6b8::feed:0ff
-2a02:6b8::feed:bad
-
-# AliDNS
-dns.alidns.com
-dns.alidns.net
-223.5.5.5
-223.6.6.6
-
-# 360DNS
-doh.360.cn
-dns.360.cn
-101.226.4.6
-218.30.118.6
-
-# Swiss Privacy
+# --- Privacy-Focused Resolvers (EU) ---
 dns.digitale-gesellschaft.ch
 doh.digitale-gesellschaft.ch
-dns.digitale-gesellschaft.org
-doh.digitale-gesellschaft.org
-
-# LibreDNS
 doh.libredns.gr
 dot.libredns.gr
-
-# ControlD
-freedns.controld.com
-doh.controld.com
-76.76.2.22
-76.76.10.22
-
-# Applied Privacy
 doh.applied-privacy.net
 dot.applied-privacy.net
+dnsforge.de
+clean.dnsforge.de
+hard.dnsforge.de
 
-# Decloudus
-dns.decloudus.com
-doh.decloudus.com
+# --- Regional Public Resolvers ---
+dns.yandex.net
+dns.yandex.com
+common.dot.dns.yandex.net
+safe.dot.dns.yandex.net
+family.dot.dns.yandex.net
+dns.alidns.com
+dns.alidns.net
+doh.pub
+dot.pub
+doh.360.cn
+dot.360.cn
+dns.360.cn
 
-# DNSlify
-dns.dnslify.com
-doh.dnslify.com
-
-# DNSForge
-dns.dnsforge.de
-doh.dnsforge.de
-
-# Browser fallback
-use-application-dns.net
-mozilla.cloudflare-dns.com
-mozilla.nextdns.io
-
-# VPN DNS
-dns.cloudflare-gateway.com
-dns.nextdns-gateway.com
+# --- VPN DNS Endpoints ---
 dns.adguard-vpn.com
-dns.mullvad.net
 dns.surfsharkdns.com
 dns.nordvpn.com
 dns.cyberghostvpn.com
 dns.privateinternetaccess.com
-103.86.96.100
-103.86.99.100
-10.8.0.1
-10.0.0.1
-10.64.0.1
-10.128.0.1
 
-# DNSCrypt (all major servers)
-dns.dnscrypt.eu
-doh.dnscrypt.eu
-dns.dnscrypt.uk
-doh.dnscrypt.uk
-dns.dnscrypt.ca
-doh.dnscrypt.ca
-dns.dnscrypt.fr
-doh.dnscrypt.fr
-dns.dnscrypt.nl
-doh.dnscrypt.nl
-dns.dnscrypt.de
-doh.dnscrypt.de
-dns.dnscrypt.org
-doh.dnscrypt.org
-dns.dnscrypt.info
-doh.dnscrypt.info
-dns.dnscrypt.xyz
-doh.dnscrypt.xyz
-dns.dnscrypt.io
-doh.dnscrypt.io
-dns.dnscrypt.us
-doh.dnscrypt.us
-dns.dnscrypt.jp
-doh.dnscrypt.jp
-dns.dnscrypt.hk
-doh.dnscrypt.hk
-dns.dnscrypt.tw
-doh.dnscrypt.tw
-dns.dnscrypt.sg
-doh.dnscrypt.sg
-dns.dnscrypt.au
-doh.dnscrypt.au
-dns.dnscrypt.in
-doh.dnscrypt.in
-dns.dnscrypt.br
-doh.dnscrypt.br
-dns.dnscrypt.mx
-doh.dnscrypt.mx
-dns.dnscrypt.ar
-doh.dnscrypt.ar
-dns.dnscrypt.za
-doh.dnscrypt.za
-dns.dnscrypt.ru
-doh.dnscrypt.ru
-dns.dnscrypt.se
-doh.dnscrypt.se
-dns.dnscrypt.no
-doh.dnscrypt.no
-dns.dnscrypt.dk
-doh.dnscrypt.dk
-dns.dnscrypt.fi
-doh.dnscrypt.fi
-dns.dnscrypt.ee
-doh.dnscrypt.ee
-dns.dnscrypt.lv
-doh.dnscrypt.lv
-dns.dnscrypt.lt
-doh.dnscrypt.lt
-dns.dnscrypt.pl
-doh.dnscrypt.pl
-dns.dnscrypt.cz
-doh.dnscrypt.cz
-dns.dnscrypt.sk
-doh.dnscrypt.sk
-dns.dnscrypt.hu
-doh.dnscrypt.hu
-dns.dnscrypt.ro
-doh.dnscrypt.ro
-dns.dnscrypt.bg
-doh.dnscrypt.bg
-dns.dnscrypt.gr
-doh.dnscrypt.gr
-dns.dnscrypt.it
-doh.dnscrypt.it
-dns.dnscrypt.es
-doh.dnscrypt.es
-dns.dnscrypt.pt
-doh.dnscrypt.pt
-dns.dnscrypt.ie
-doh.dnscrypt.ie
-dns.dnscrypt.ch
-doh.dnscrypt.ch
-dns.dnscrypt.at
-doh.dnscrypt.at
-dns.dnscrypt.be
-doh.dnscrypt.be
-dns.dnscrypt.lu
-doh.dnscrypt.lu
-dns.dnscrypt.li
-doh.dnscrypt.li
-dns.dnscrypt.is
-doh.dnscrypt.is
-dns.dnscrypt.nz
-doh.dnscrypt.nz
+# --- Legacy / Discontinued (kept to block stale client configs) ---
+dns.mullvad.net
+adblock.dns.mullvad.net
+base.dns.mullvad.net
+extended.dns.mullvad.net
+family.dns.mullvad.net
+all.dns.mullvad.net
+doh.mullvad.net
+dot.mullvad.net
+
+# --- Canary Domains (handled natively by Pi-hole FTL with NXDOMAIN) ---
+# Leaving these out of standard adlists avoids returning 0.0.0.0 instead of NXDOMAIN.
+# Pi-hole already blocks them by default via BLOCK_ICLOUD_PR and MOZILLA_CANARY:
+# use-application-dns.net
+# mask.icloud.com
+# mask-h2.icloud.com
